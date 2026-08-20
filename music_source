@@ -1,0 +1,101 @@
+{
+  "protocolVersion": 1,
+  "scripts": [
+    {
+      "id": "huibq",
+      "name": "Huibq_lxmusic源",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/huibq/latest.js",
+      "enabled": true,
+      "sources": [
+        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k"], "enabled": true },
+        { "id": "kg", "name": "kg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k"], "enabled": true },
+        { "id": "tx", "name": "tx", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k"], "enabled": true },
+        { "id": "wy", "name": "wy", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k"], "enabled": true },
+        { "id": "mg", "name": "mg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k"], "enabled": true }
+      ]
+    },
+    {
+      "id": "ikun",
+      "name": "ikun音源",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/ikun/latest.js",
+      "enabled": true,
+      "sources": [
+        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit", "hires"], "enabled": true },
+        { "id": "wy", "name": "wy", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit", "hires", "atmos", "master"], "enabled": true },
+        { "id": "git", "name": "git", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac"], "enabled": true }
+      ]
+    },
+    {
+      "id": "flower",
+      "name": "野花",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js",
+      "enabled": true,
+      "sources": [
+        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
+        { "id": "wy", "name": "wy", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
+        { "id": "mg", "name": "mg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
+        { "id": "tx", "name": "tx", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
+        { "id": "kg", "name": "kg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true }
+      ]
+    },
+    {
+      "id": "grass",
+      "name": "野草",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/grass/latest.js",
+      "enabled": true,
+      "sources": [
+        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true }
+      ]
+    },
+    {
+      "id": "lx",
+      "name": "[独家音源]",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js",
+      "enabled": true,
+      "sources": [
+        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit"], "enabled": true },
+        { "id": "kg", "name": "kg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit"], "enabled": true },
+        { "id": "tx", "name": "tx", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit"], "enabled": true },
+        { "id": "wy", "name": "wy", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit"], "enabled": true },
+        { "id": "mg", "name": "mg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "flac24bit"], "enabled": true },
+        { "id": "local", "name": "local", "type": "music", "actions": ["musicUrl", "pic", "lyric"], "qualitys": [], "enabled": true }
+      ]
+    },
+    {
+      "id": "qdy",
+      "name": "全豆要[聚合音源]",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js",
+      "enabled": true,
+      "sources": [
+        { "id": "wy", "name": "网易云音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["24bit", "flac", "320k", "192k", "128k"], "enabled": true },
+        { "id": "tx", "name": "QQ音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["24bit", "flac", "320k", "192k", "128k"], "enabled": true },
+        { "id": "kw", "name": "酷我音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["24bit", "flac", "320k", "192k", "128k"], "enabled": true },
+        { "id": "kg", "name": "酷狗音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["24bit", "flac", "320k", "192k", "128k"], "enabled": true },
+        { "id": "mg", "name": "咪咕音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["24bit", "flac", "320k", "192k", "128k"], "enabled": true },
+        { "id": "qsvip", "name": "汽水VIP", "type": "music", "actions": ["musicSearch", "musicUrl", "lyric"], "qualitys": ["128k", "320k", "flac", "flac24bit"], "enabled": true }
+      ]
+    },
+    {
+      "id": "juhe",
+      "name": "聚合API接口 (CF)",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/juhe/latest.js",
+      "enabled": true,
+      "note": "sources/qualitys 由远端 https://api.music.lerd.dpdns.org/init.conf 动态下发；当前接口 429，本地脚本无静态清单",
+      "sources": []
+    },
+    {
+      "id": "sixyin",
+      "name": "六音音源",
+      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js",
+      "enabled": true,
+      "note": "强混淆且依赖 www.sixyin.com 校验；站点 DNS 不可达，未能可靠导出 qualitys。代码侧可见平台 kw/kg/tx/wy/mg，action 为 musicUrl",
+      "sources": [
+        { "id": "kw", "name": "酷我音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true },
+        { "id": "kg", "name": "酷狗音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true },
+        { "id": "tx", "name": "QQ音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true },
+        { "id": "wy", "name": "网易音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true },
+        { "id": "mg", "name": "咪咕音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true }
+      ]
+    }
+  ]
+}
