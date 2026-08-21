@@ -26,28 +26,6 @@
       ]
     },
     {
-      "id": "flower",
-      "name": "野花",
-      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/flower/latest.js",
-      "enabled": true,
-      "sources": [
-        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
-        { "id": "wy", "name": "wy", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
-        { "id": "mg", "name": "mg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
-        { "id": "tx", "name": "tx", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true },
-        { "id": "kg", "name": "kg", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true }
-      ]
-    },
-    {
-      "id": "grass",
-      "name": "野草",
-      "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/grass/latest.js",
-      "enabled": true,
-      "sources": [
-        { "id": "kw", "name": "kw", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k"], "enabled": true }
-      ]
-    },
-    {
       "id": "lx",
       "name": "[独家音源]",
       "scriptUrl": "https://raw.githubusercontent.com/pdone/lx-music-source/main/lx/latest.js",
@@ -95,6 +73,19 @@
         { "id": "tx", "name": "QQ音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true },
         { "id": "wy", "name": "网易音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true },
         { "id": "mg", "name": "咪咕音乐", "type": "music", "actions": ["musicUrl"], "qualitys": [], "enabled": true }
+      ]
+    },
+    {
+      "id": "molan",
+      "name": "墨澜聚合音源 v2.3.0",
+      "scriptUrl": "https://raw.githubusercontent.com/guoyue2010/lxmusic-/refs/heads/main/V260817/%E6%8E%A8%E8%8D%90/%E5%A2%A8%E6%BE%9C%E9%9F%B3%E4%B9%90%E6%BA%90v2.3.0.js",
+      "enabled": true,
+      "sources": [
+        { "id": "tx", "name": "QQ音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac"], "enabled": true },
+        { "id": "wy", "name": "网易云音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac"], "enabled": true },
+        { "id": "kw", "name": "酷我音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "192k", "320k", "flac", "flac24bit"], "enabled": true },
+        { "id": "kg", "name": "酷狗音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac", "hires", "atmos", "master"], "enabled": true },
+        { "id": "mg", "name": "咪咕音乐", "type": "music", "actions": ["musicUrl"], "qualitys": ["128k", "320k", "flac"], "enabled": true }
       ]
     }
   ]
